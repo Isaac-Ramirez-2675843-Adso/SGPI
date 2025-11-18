@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "219340030009",
+    "project_id": "sigepar",
+    "storage_bucket": "sigepar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219340030009:android:bca0321732f6e7c9004de8",
+        "android_client_info": {
+          "package_name": "com.mycompany.sgpi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "219340030009-43hbmuikoljofh9fcu8kop3k8nahtba8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.sgpi",
+            "certificate_hash": "ef1f5398c6099e33991f083933f72bcf830a9d69"
+          }
+        },
+        {
+          "client_id": "219340030009-mu4hl90erj1h7c1tl15f1j9v3ln68edd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.sgpi",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "219340030009-92dak3pm2guolh444vkv4o252eaera5f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPGhisUuChaxlI8AZVXYYhnLZNfBHOAec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "219340030009-92dak3pm2guolh444vkv4o252eaera5f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "219340030009-8gf0kpgbd25kq760vqgieo0s283c48vi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.sgpi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
